@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>منصة حصيف — v22.7</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="./assets/style.css"></head><body>
+<header class="header"><div class="container py-3 flex items-center justify-between">
+  <a class="flex items-center gap-3" href="./">
+    <img class="hero-logo" src="./assets/hasseef-logo.svg" alt="حصيف">
+    <div><div class="text-lg md:text-xl font-extrabold">منصة حصيف — Hasseef</div>
+    <div class="text-xs text-slate-500">بوابة وطنية للتكامل التنموي</div></div>
+  </a>
+  <nav class="hidden md:flex items-center gap-2 text-sm">
+    <a class="btn" href="./about.html">عن المنصة</a>
+    <a class="btn" href="./privacy.html">الخصوصية</a>
+    <a class="btn" href="./terms.html">الاتفاقية</a>
+    <a class="btn" href="./contact.html">تواصل</a>
+    <a class="btn btn-primary" href="./account.html?type=gov">دخول</a>
+  </nav>
+</div></header>
+
+<main class="container py-6">
+  <section class="card">
+    <div class="section-title">منصة وطنية للتكامل التنموي</div>
+    <p class="text-slate-600">ربط التحديات بالحلول والتمويل والتنفيذ وقياس الأثر — عبر حسابات لكل قطاع وشركاء استراتيجيين.</p>
+  </section>
+
+  <section class="card mt-4">
+    <div class="section-title">الحسابات</div>
+    <div class="grid4">
+      <a class="card" href="./account.html?type=gov">الجهات الحكومية</a>
+      <a class="card" href="./account.html?type=emirate">الإمارات</a>
+      <a class="card" href="./account.html?type=private">القطاع الخاص</a>
+      <a class="card" href="./account.html?type=nonprofit">غير الربحي</a>
+      <a class="card" href="./account.html?type=university">الجامعات</a>
+      <a class="card" href="./account.html?type=individual">الأفراد</a>
+      <a class="card" href="./account.html?type=donor">المانحون</a>
+      <a class="card" href="./account.html?type=partners">الشركاء الاستراتيجيون</a>
+    </div>
+  </section>
+
+  <section class="card mt-4">
+    <div class="section-title">الشركاء والرعاة</div>
+    <div class="logo-rail">
+      <a class="cell" href="./partner.html?slug=sdb"><img src="./assets/partners/sdb.png" onerror="this.style.display='none'"><div><b>SDB</b></div></a>
+      <a class="cell" href="./partner.html?slug=monshaat"><img src="./assets/partners/monshaat.png" onerror="this.style.display='none'"><div><b>Monsha’at</b></div></a>
+      <a class="cell" href="./partner.html?slug=ncnp"><img src="./assets/partners/ncnp.png" onerror="this.style.display='none'"><div><b>NCNP</b></div></a>
+      <a class="cell" href="./partner.html?slug=hrsd"><img src="./assets/partners/hrsd.png" onerror="this.style.display='none'"><div><b>HRSD</b></div></a>
+      <a class="cell" href="./partner.html?slug=mc"><img src="./assets/partners/mc.png" onerror="this.style.display='none'"><div><b>MC</b></div></a>
+      <a class="cell" href="./partner.html?slug=mep"><img src="./assets/partners/mep.png" onerror="this.style.display='none'"><div><b>MEP</b></div></a>
+      <a class="cell" href="./partner.html?slug=rdia"><img src="./assets/partners/rdia.png" onerror="this.style.display='none'"><div><b>RDIA</b></div></a>
+      <a class="cell" href="./partner.html?slug=ndf"><img src="./assets/partners/ndf.png" onerror="this.style.display='none'"><div><b>NDF</b></div></a>
+      <a class="cell" href="./partner.html?slug=asda"><img src="./assets/partners/asda.png" onerror="this.style.display='none'"><div><b>ASDA</b></div></a>
+      <a class="cell" href="./partner.html?slug=adaa"><img src="./assets/partners/adaa.png" onerror="this.style.display='none'"><div><b>ADAA</b></div></a>
+    </div>
+  </section>
+
+  <footer class="footer container">© منصة حصيف — إصدار v22.7 (نموذج أولي)</footer>
+</main></body></html>
